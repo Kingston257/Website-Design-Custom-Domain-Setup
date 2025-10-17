@@ -1,2 +1,2 @@
 # Website-Design-Custom-Domain-Setup
-Built and launched responsive websites for Femex and Orbital using Google Sites
+Built and launched responsive websites for Femex Technology using Google Sites
